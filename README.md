@@ -1,0 +1,2 @@
+# Bookself
+Vibecoded bullshit library
